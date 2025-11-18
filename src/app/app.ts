@@ -1,16 +1,18 @@
-import { Component, signal } from '@angular/core';
+import { Component, signal, VERSION  } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Navigation } from './navigation/navigation'; 
+import { CalculatorConverter  } from './calculator-converter/calculator-converter'; 
+import { TemperatureType } from '../share/TemperatureEnum';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  template: `
-    <h1>Welcome to {{ title() }}!</h1>
-
-    <router-outlet />
-  `,
+  imports: [RouterOutlet,Navigation,CalculatorConverter,],
+  templateUrl: "./app.html",
   styles: [],
 })
 export class App {
-  protected readonly title = signal('temp-converter');
+  angularVersion = VERSION.full
+  protected readonly title = signal(this.angularVersion)
+  protected readonly TemperatureType = TemperatureType;
+  
 }

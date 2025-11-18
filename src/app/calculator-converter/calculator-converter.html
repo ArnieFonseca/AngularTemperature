@@ -1,0 +1,46 @@
+
+<div class="container">
+  <div class="row">
+    <div class="col-3">
+        @if (mode === temperatureMode.Fahrenheit) {
+          <i>Fahrenheit</i>
+        } @else {
+          <i>Celsius</i>
+        }  
+        <b class="text-danger fw-semibold">&nbsp;*</b>    
+    </div>
+    <div class="col-3">
+      <input type="text" name="srcTemperature" #srcTemperature id="" 
+      (keydown)="onKeyDownEvent($event)"
+      (keypress)="onSourceKeyPress($event)"
+      />
+    </div>
+    <div class="col">
+     &nbsp;
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-3">
+        @if (mode === temperatureMode.Fahrenheit) {
+          <i>Celsius</i>
+        } @else {
+          <i>Fahrenheit</i>
+        }      
+    </div>
+    <div class="col-3">
+      <input type="text" name="tgtTemperature" id="" readonly value="{{result()}}" class="bg-light"/>
+    </div>
+    <div class="col">
+      <button type="button" (click)="onClickEvent()" class="btn btn-primary">
+        @if (mode === temperatureMode.Fahrenheit) {
+          Convert to Celsius
+        } @else {
+          Convert to Fahrenheit
+        } 
+    </button>
+    </div>
+  </div>
+  <div class="row">
+     <div [hidden]="!isError()" class="col text-danger fw-semibold fst-italic">Error in source field</div>
+  </div>
+</div>
