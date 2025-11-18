@@ -1,7 +1,7 @@
 import { Component, signal, WritableSignal, ViewChild, ElementRef, Input } from '@angular/core';
-import { NumericValidator } from '../../share/numeric-validator';
-import { TemperatureType } from '../../share/TemperatureEnum';
-import { CallServer } from '../services/call-server';
+import { NumericValidator } from '../../../share/numeric-validator';
+import { TemperatureType } from '../../../share/TemperatureEnum';
+import { CallServer } from '../../services/call-server';
 
 @Component({
   selector: 'app-calculator-converter',
