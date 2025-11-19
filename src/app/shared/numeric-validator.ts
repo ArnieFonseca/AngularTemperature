@@ -16,7 +16,7 @@ export class NumericValidator {
     const buff  =  trgElement.value
     const currPosition = trgElement.selectionStart
     
-        // Check if the pressed key is in the allowed list
+    // Check if the pressed key is in the allowed list
     if (!allowedKeys.includes(event.key)) {
       event.preventDefault()
       return false

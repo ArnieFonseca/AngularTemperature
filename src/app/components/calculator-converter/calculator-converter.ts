@@ -1,6 +1,6 @@
 import { Component, signal, WritableSignal, ViewChild, ElementRef, Input } from '@angular/core';
-import { NumericValidator } from '../../share/numeric-validator';
-import { TemperatureType } from '../../share/TemperatureEnum';
+import { NumericValidator } from '../../shared/numeric-validator';
+import { TemperatureType } from '../../shared/TemperatureEnum';
 import { CallServer } from '../../services/call-server';
 
 @Component({

@@ -1,6 +1,6 @@
 import { Routes } from '@angular/router';
 import { Home } from './components/home/home';
-import { TemperatureType } from './share/TemperatureEnum';
+import { TemperatureType } from './shared/TemperatureEnum';
 
 export const routes: Routes = [
   {

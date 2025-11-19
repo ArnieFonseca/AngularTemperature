@@ -1,5 +1,5 @@
 import { Injectable } from '@angular/core';
-import { TemperatureType } from '../share/TemperatureEnum';
+import { TemperatureType } from '../shared/TemperatureEnum';
 
 @Injectable({
   providedIn: 'root',
