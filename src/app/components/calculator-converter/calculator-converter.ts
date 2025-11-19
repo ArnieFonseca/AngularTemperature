@@ -18,7 +18,7 @@ export class CalculatorConverter {
   result: WritableSignal<string> = signal('');
   temperatureMode = TemperatureType;
 
-  @Input() mode: TemperatureType = TemperatureType.Celsius;
+  @Input() mode!: TemperatureType  
   @ViewChild('srcTemperature') srcTemperature!: ElementRef;
 
   // Handler for keypress events on the source temperature input
